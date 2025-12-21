@@ -13,6 +13,11 @@ Url: https://advancemame.sourceforge.net/boot-download.html
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 makebootfat is a command line utility able to create 
 bootable USB disks for Linux and Windows 
