@@ -1,6 +1,6 @@
 %define name makebootfat
 %define version 1.4
-%define release 7
+%define release 8
 
 Summary: A command line utility able to create bootable USB disks
 Name: %{name}
@@ -9,7 +9,7 @@ Release: %{release}
 Source0: http://puzzle.dl.sourceforge.net/sourceforge/advancemame/%{name}-%{version}.tar.bz2
 License: GPL
 Group: System/Kernel and hardware 
-Url: https://advancemame.sourceforge.net/boot-download.html
+Url: https://github.com/amadvance/makebootfat/
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
 
